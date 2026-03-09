@@ -1,0 +1,61 @@
+('C:\\Users\\felip\\OneDrive\\Área de '
+ 'Trabalho\\JogoPy\\DungeonGame\\build\\Cavaleiro de Fogo\\Cavaleiro de '
+ 'Fogo.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\build\\Cavaleiro de Fogo\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\build\\Cavaleiro de '
+   'Fogo\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\build\\Cavaleiro de '
+   'Fogo\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\build\\Cavaleiro de '
+   'Fogo\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\build\\Cavaleiro de '
+   'Fogo\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\build\\Cavaleiro de '
+   'Fogo\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\venv\\Lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\Users\\felip\\OneDrive\\Área de '
+   'Trabalho\\JogoPy\\DungeonGame\\venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('main',
+   'C:\\Users\\felip\\OneDrive\\Área de Trabalho\\JogoPy\\DungeonGame\\main.py',
+   'PYSOURCE')],
+ 'python312.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
